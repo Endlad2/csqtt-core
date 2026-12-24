@@ -67,6 +67,7 @@ for a in "\$@"; do
     case "\$a" in
         --target=*|-target=*) ;;
         -melf_i386|-Wl,-melf_i386) ;;
+        -mfix-cortex-a53-843419) ;;
         *) set -- "\$@" "\$a" ;;
     esac
 done
